@@ -1,6 +1,6 @@
 cask "velo" do
-  version "1.8.2"
-  sha256 "335822d09c761384d1a27aab08f2c91ad5dde03cab5f815a3ec4590961af7261"
+  version "2.0.0"
+  sha256 "c696f51a23ee80989e31ec132878d1c7482b1ad41a5d6552a09739c5cc62ce9f"
 
   url "https://github.com/Ruchin-Audichya/velo/releases/download/v#{version}/Velo-#{version}-macos-arm64.dmg"
   name "Velo"
